@@ -1,0 +1,25 @@
+spring.application.name=postgresql-passwordless
+
+# Vault basic configuration
+spring.cloud.vault.enabled=true
+spring.cloud.vault.host=127.0.0.1
+spring.cloud.vault.port=8200
+spring.cloud.vault.scheme=http
+spring.cloud.vault.fail-fast=true
+
+# AppRole authentication
+spring.cloud.vault.authentication=APPROLE
+spring.cloud.vault.app-role.role-id=${role_id}
+spring.cloud.vault.app-role.secret-id=${secret_id}
+spring.cloud.vault.app-role.app-role-path=approle
+
+# KV disable secrets
+spring.cloud.vault.kv.enabled=false
+
+# Liquibase
+spring.liquibase.enabled=false
+
+spring.datasource.url=jdbc:postgresql://127.0.0.1:5432/my_app_db
+
+
+
