@@ -2,12 +2,10 @@ resource "vault_policy" "postgres_policy" {
   name = "postgres-app-policy"
 
   policy = <<EOT
-# Lees credentials voor PostgreSQL
 path "database/creds/postgres-role" {
   capabilities = ["read"]
 }
 
-# Lees credential informatie
 path "database/config/postgres-connection" {
   capabilities = ["read"]
 }
