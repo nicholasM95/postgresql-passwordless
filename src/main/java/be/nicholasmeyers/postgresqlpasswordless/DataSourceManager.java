@@ -118,15 +118,6 @@ public class DataSourceManager {
         return ds;
     }
 
-    /*private void cleanupOldDataSource(String oldKey) {
-        try {
-            dataSourceRouter.removeDataSource(oldKey);
-            log.info("🗑️ Old DataSource removed from router: {}", oldKey);
-        } catch (Exception e) {
-            log.warn("⚠️ Error cleaning up old DataSource: {}", e.getMessage());
-        }
-    }*/
-
     private void cleanupOldDataSource(String oldKey) {
         try {
             Map<Object, DataSource> resolvedDataSources = dataSourceRouter.getResolvedDataSources();
